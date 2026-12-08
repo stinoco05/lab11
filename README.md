@@ -4,8 +4,8 @@
 
 ## Identificación (completa antes del primer ejercicio)
 
-- **Nombre y apellido:**
-- **Fecha:**
+- **Nombre y apellido:** Santiago Tinoco
+- **Fecha:** 
 - **URL del repositorio:**
 
 ## Objetivos
